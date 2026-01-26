@@ -30,34 +30,47 @@
         {
             label1 = new Label();
             button1 = new Button();
+            checkedListBox1 = new CheckedListBox();
             SuspendLayout();
             // 
             // label1
             // 
             label1.AutoSize = true;
-            label1.Location = new Point(567, 157);
+            label1.Location = new Point(648, 209);
             label1.Name = "label1";
-            label1.Size = new Size(13, 15);
+            label1.Size = new Size(17, 20);
             label1.TabIndex = 0;
             label1.Text = "0";
             // 
             // button1
             // 
-            button1.Location = new Point(375, 251);
+            button1.Location = new Point(429, 335);
+            button1.Margin = new Padding(3, 4, 3, 4);
             button1.Name = "button1";
-            button1.Size = new Size(75, 23);
+            button1.Size = new Size(86, 31);
             button1.TabIndex = 1;
             button1.Text = "click";
             button1.UseVisualStyleBackColor = true;
             button1.Click += button1_Click;
             // 
+            // checkedListBox1
+            // 
+            checkedListBox1.FormattingEnabled = true;
+            checkedListBox1.Items.AddRange(new object[] { "add", "subtract" });
+            checkedListBox1.Location = new Point(346, 97);
+            checkedListBox1.Name = "checkedListBox1";
+            checkedListBox1.Size = new Size(150, 114);
+            checkedListBox1.TabIndex = 2;
+            // 
             // Form1
             // 
-            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(800, 450);
+            ClientSize = new Size(914, 600);
+            Controls.Add(checkedListBox1);
             Controls.Add(button1);
             Controls.Add(label1);
+            Margin = new Padding(3, 4, 3, 4);
             Name = "Form1";
             Text = "Form1";
             ResumeLayout(false);
@@ -68,5 +81,6 @@
 
         private Label label1;
         private Button button1;
+        private CheckedListBox checkedListBox1;
     }
 }
